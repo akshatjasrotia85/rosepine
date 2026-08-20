@@ -1,0 +1,8 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "RosePine",
+        "Name": "RosePine"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": ""
+}
